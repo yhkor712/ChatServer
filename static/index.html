@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聊天室</title>
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <!-- 侧边栏 -->
+    <div class="sidebar">
+        <h2>聊天室</h2>
+        <div class="room-input">
+            <input type="text" id="newRoom" placeholder="输入聊天室名称">
+            <button onclick="createRoom()">创建</button>
+        </div>
+        <div id="roomList"></div>
+    </div>
+
+
+    <!-- 主聊天区域 -->
+    <div class="main-chat">
+        <div class="chat-header">
+            <div class="room-info">
+                <h2>房间: <span id="roomName">默认</span></h2>
+                <h3>用户: <span id="displayUsername">匿名</span></h3>
+            </div>
+            <div class="user-input">
+                <input type="text" id="username" placeholder="输入用户名">
+                <button onclick="saveUsername()">修改</button>
+            </div>
+        </div>
+
+        <!-- 聊天窗口 -->
+        <div id="chat-container">
+            <div id="chat"></div>
+        </div>
+
+        <!-- 发送消息输入框 -->
+        <!-- 发送消息输入框（仿 ChatGPT） -->
+        <div class="input-area">
+            <textarea id="message" placeholder="输入消息..." oninput="adjustHeight(this)" onkeypress="handleKeyPress(event)"></textarea>
+            <button onclick="sendMessage()">发送</button>
+        </div>
+
+
+        <!-- 文件上传 -->
+        <div class="upload-area">
+            <input type="file" id="fileInput">
+            <button onclick="uploadFile()">📁 上传文件</button>
+        </div>
+    </div>
+</div>
+
+<!-- 复制成功提示 -->
+<div id="copyNotification" class="copy-notification">✅ 已复制</div>
+
+<script src="chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+/* 🎨 全局样式 */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+}
+
+/* 📌 页面布局 */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* 🎨 侧边栏 */
+.sidebar {
+    width: 250px;
+    padding: 20px;
+    background: var(--sidebar-background);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    border-right: 2px solid var(--sidebar-border);
+    align-items: center;
+}
+
+/* 📌 侧边栏标题 */
+.sidebar h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* 📌 聊天室输入框 & 按钮 */
+.room-input {
+    display: flex;
+    width: 100%;
+    gap: 5px;
+    justify-content: center;
+}
+
+.room-input input {
+    flex-grow: 1;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid var(--input-border);
+    font-size: 16px;
+    background: var(--input-background);
+    color: var(--text-color);
+}
+
+.room-input button {
+    padding: 12px;
+    background: var(--button-bg);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    width: 30%;
+    min-width: 60px;
+}
+
+.room-input button:hover {
+    background: var(--button-hover-bg);
+}
+
+/* 📌 聊天室列表 */
+#roomList {
+    margin-top: 15px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#roomList button {
+    width: 100%;
+    padding: 10px;
+    background: var(--input-background);
+    color: var(--text-color);
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 16px;
+}
+
+#roomList button:hover {
+    background: var(--copy-text-hover-bg);
+}
+
+/* 🎨 主聊天区 */
+.main-chat {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* 📌 聊天顶部 */
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--button-bg);
+    color: white;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* 📌 用户输入框 */
+.user-input input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid var(--input-border);
+    background: var(--input-background);
+    color: var(--text-color);
+}
+
+/* 📌 用户按钮 */
+.user-input button {
+    padding: 10px;
+    background: var(--button-hover-bg);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.user-input button:hover {
+    background: var(--button-bg);
+}
+
+/* 📌 聊天窗口 */
+#chat-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    background: var(--chat-background);
+    padding: 10px;
+    overflow-y: auto;
+    border: 1px solid var(--chat-border);
+    border-radius: 8px;
+}
+/* 📌 输入区域（仿 ChatGPT 设计） */
+.input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--input-background);
+    border: 1px solid var(--input-border);
+    border-radius: 8px;
+    padding: 10px;
+    position: relative;
+    max-width: 100%;
+}
+
+/* 📌 自动扩展的输入框 */
+.input-area textarea {
+    flex-grow: 1;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    resize: none;
+    font-size: 16px;
+    max-height: 150px;
+    overflow-y: auto;
+    line-height: 1.5;
+    outline: none;
+}
+
+/* 📌 发送按钮 */
+.input-area button {
+    padding: 10px 14px;
+    background: var(--button-bg);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-area button:hover {
+    background: var(--button-hover-bg);
+}
+
+/* 📌 文件上传 */
+.upload-area button {
+    padding: 12px;
+    background: var(--button-hover-bg);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.upload-area button:hover {
+    background: var(--button-bg);
+}
+
+/* 📌 消息容器 */
+.message-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px;
+    margin: 5px 0;
+    background: var(--input-background);
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 📌 消息文本 */
+.copy-text {
+    cursor: pointer;
+    padding: 10px;
+    background: var(--copy-text-bg);
+    border-radius: 5px;
+    color: var(--text-color);
+    transition: background 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+    word-break: break-word;
+    white-space: pre-wrap;
+}
+
+.copy-text:hover {
+    background: var(--copy-text-hover-bg);
+}
+
+/* 📌 复制成功的通知 */
+.copy-notification {
+    display: none;
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--notification-bg);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}

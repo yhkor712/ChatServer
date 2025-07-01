@@ -1,0 +1,40 @@
+{
+  "aa": [
+    {
+      "username": "匿名",
+      "room": "aa",
+      "text": "ass"
+    },
+    {
+      "username": "匿名",
+      "room": "aa",
+      "text": "sdsd"
+    }
+  ],
+  "aaaa": [
+    {
+      "username": "匿名",
+      "room": "aaaa",
+      "text": "asasa"
+    },
+    {
+      "username": "aa112",
+      "room": "aaaa",
+      "text": "121"
+    },
+    {
+      "username": "系统",
+      "room": "aaaa",
+      "text": "上传了文件:",
+      "file": "/uploads/2.jpg",
+      "fileName": "2.jpg"
+    },
+    {
+      "username": "系统",
+      "room": "aaaa",
+      "text": "📁 2.jpg 上传成功",
+      "file": "/uploads/2.jpg",
+      "fileName": "2.jpg"
+    }
+  ]
+}

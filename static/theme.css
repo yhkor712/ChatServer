@@ -1,0 +1,16 @@
+/* 📌 颜色变量（极简黑白主题） */
+:root {
+    --background-color: #f0f0f0; /* 全局背景 */
+    --sidebar-background: #2b2b2b; /* 侧边栏背景 */
+    --sidebar-border: #444; /* 侧边栏边框 */
+    --button-bg: #666666; /* 按钮背景 */
+    --button-hover-bg: #777777; /* 按钮悬停 */
+    --text-color: #333; /* 主要文本颜色 */
+    --chat-background: #fafafa; /* 聊天窗口背景 */
+    --chat-border: #ccc; /* 聊天边框 */
+    --input-background: #f4f4f4; /* 输入框背景 */
+    --input-border: #bbb; /* 输入框边框 */
+    --copy-text-bg: #e9ecef; /* 消息框背景 */
+    --copy-text-hover-bg: #d6d8db; /* 消息悬停背景 */
+    --notification-bg: rgba(66, 66, 66, 0.9); /* 复制成功提示 */
+}
